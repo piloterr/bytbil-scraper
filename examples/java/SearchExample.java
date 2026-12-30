@@ -14,7 +14,7 @@ public class SearchExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("audi");
+        String query = "query=" + enc("volvo v60");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/bytbil/search?" + query))
